@@ -20,3 +20,6 @@ backend/.vs/
 # OS
 .DS_Store
 Thumbs.db
+.node_modules/
+.env
+
