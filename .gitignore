@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+frontend/chinese-auction-client/node_modules/
+
+# Angular
+frontend/chinese-auction-client/dist/
+frontend/chinese-auction-client/.angular/
+frontend/chinese-auction-client/.sass-cache/
+
+# .NET
+backend/**/bin/
+backend/**/obj/
+backend/**/*.user
+backend/**/*.suo
+backend/.vs/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,8 @@
+﻿namespace WebApplication3.Interfaces
+{
+    public interface IAuthService
+    {
+        string HashPassword(string password);
+        bool VerifyPassword(string password, string hash);
+    }
+}
